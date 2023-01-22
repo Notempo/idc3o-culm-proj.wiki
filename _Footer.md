@@ -1,5 +1,6 @@
 Jan 16, 2023
 - Finished discovery
+
 Jan 17, 2023
 - Game template found
 Jan 18, 2023
