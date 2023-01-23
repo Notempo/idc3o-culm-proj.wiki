@@ -25,4 +25,6 @@ Jan 21, 2023
 
 Jan 22, 2023
 - Make a chest for the rusty knife
-- Make enemy
+
+Jan 23, 2023
+- Made enemy sprite
