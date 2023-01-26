@@ -1,8 +1,8 @@
 Welcome to the idc3o-culm-proj wiki!
 
-Intro, Map - Steven Ma
+Intro, Map - Steven M.
 
-Assets, VA of main character - Chongyang Wang
+Assets, VA of main character - Chongyang W.
 
 Coding, Soundtrack - Kevin X.
 
