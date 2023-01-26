@@ -6,4 +6,6 @@ Assets, VA of main character - Chongyang W.
 
 Coding, Soundtrack - Kevin X.
 
+2D Grid Template - Iconocat Studio 
+
 And others.
