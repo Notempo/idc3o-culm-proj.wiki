@@ -28,3 +28,9 @@ Jan 22, 2023
 
 Jan 23, 2023
 - Made enemy sprite
+
+Jan 24, 2023
+- New map, linked it using spawnPos and transitionZone
+
+Jan 25, 2023
+- Added original soundtrack
