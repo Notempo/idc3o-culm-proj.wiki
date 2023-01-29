@@ -1,6 +1,6 @@
 Welcome to the idc3o-culm-proj wiki!
 
-Intro, Map - Steven M.
+Intro, Map, Assets - Steven M.
 
 Assets, VA of main character - Chongyang W.
 
