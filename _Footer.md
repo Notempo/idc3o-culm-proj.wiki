@@ -34,3 +34,6 @@ Jan 24, 2023
 
 Jan 25, 2023
 - Added original soundtrack
+
+Jan 26, 2023
+- UI
